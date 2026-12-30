@@ -20,6 +20,8 @@ EXCLUDED_CARRIERS = {
 PAGE_SIZE = 50
 FEED_TITLE = "ΕΠΡΜ ΥΠΕΝ - Custom License Feed"
 FEED_LINK = "https://eprm.ypen.gr"
+# Keep in sync with the workflow cron: '0 */3 * * *' -> every 180 minutes
+TTL_MINUTES = 180
 
 # Human readable decision types (values validated against /v1/license-decision-types)
 DECISION_TYPES = {
@@ -299,6 +301,7 @@ def build_feed(items, last_build):
     ).text = "Automated RSS feed for filtered EPRM (YPEN) license decisions"
     ET.SubElement(channel, "language").text = "el"
     ET.SubElement(channel, "lastBuildDate").text = last_build
+    ET.SubElement(channel, "ttl").text = str(TTL_MINUTES)
 
     for item in items:
         carrier = item.get("project_carrier_name") or "N/A"
