@@ -21,7 +21,7 @@ jobs:
           python-version: '3.11'
 
       - name: Generate RSS feed
-        run: python eprm_tools/generate_rss.py
+        run: python generate_rss.py
 
       - name: Commit and push feed.xml if changed
         run: |
