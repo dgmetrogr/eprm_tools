@@ -200,11 +200,13 @@ def collect_items(fetcher):
         while True:
             params = {
                 "q": term,
-                "fq": scope_filters(),
                 "size": PAGE_SIZE,
                 "page": page,
                 "sort": "recent",
+                "advanced": "true",
             }
+            if term != '"ΑΚΙΝΗΤΑ ΘΡΙΑΣ"':
+                params["fq"] = scope_filters()
             url = f"{SEARCH_URL}?{urllib.parse.urlencode(params, doseq=True)}"
             try:
                 data = fetcher.json(url)
