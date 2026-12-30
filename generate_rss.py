@@ -10,7 +10,7 @@ from email.utils import format_datetime
 from pathlib import Path
 
 BASE_URL = "https://api.eprm.ypen.gr/v1/license-decisions"
-TERMS = ["ΜΕΤΡΟ ΑΕΒΕ", "Ten Brinke"]
+TERMS = ["ΜΕΤΡΟ ΑΕΒΕ", "Ten Brinke", "ΑΚΙΝΗΤΑ ΘΡΙΑΣ"]
 EXCLUDED_CARRIERS = {
     "ΕΛΛΗΝΙΚΟ ΜΕΤΡΟ Α.Ε.",
     "ΑΤΤΙΚΟ ΜΕΤΡΟ Α.Ε.",
@@ -18,7 +18,7 @@ EXCLUDED_CARRIERS = {
     "ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΕΛΕΥΣΙΝΑΣ ΘΡΙΑΣΙΟ",
 }
 PAGE_SIZE = 50
-FEED_TITLE = "ΕΠΡΜ ΥΠΕΝ - Custom License Feed"
+FEED_TITLE = "ΕΠΡΜ ΥΠΕΝ - Custom License Feed (ΜΕΤΡΟ ΑΕΒΕ, Ten Brinke, ΑΚΙΝΗΤΑ ΘΡΙΑΣ)"
 FEED_LINK = "https://eprm.ypen.gr"
 # Keep in sync with the workflow cron: '0 */3 * * *' -> every 180 minutes
 TTL_MINUTES = 180
