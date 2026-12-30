@@ -2,7 +2,7 @@ name: Generate RSS Feed
 
 on:
   schedule:
-    - cron: '0 */3 * * *'  # Runs every 3 hours
+    - cron: '37 */3 * * *'  # Runs every 3 hours
   workflow_dispatch:
 
 permissions:
