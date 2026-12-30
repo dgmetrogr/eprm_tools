@@ -30,10 +30,12 @@ UNIT_UID = None
 SEARCH_TERMS = [
     '"ΜΕΤΡΟ ΑΕΒΕ"',
     '"ΜΕΤΡΟ Α.Ε.Β.Ε."',
+    '"ΑΚΙΝΗΤΑ ΘΡΙΑΣ"',
 ]
 TERM_LABELS = {
     '"ΜΕΤΡΟ ΑΕΒΕ"': "ΜΕΤΡΟ ΑΕΒΕ",
     '"ΜΕΤΡΟ Α.Ε.Β.Ε."': "ΜΕΤΡΟ ΑΕΒΕ",
+    '"ΑΚΙΝΗΤΑ ΘΡΙΑΣ"': "ΑΚΙΝΗΤΑ ΘΡΙΑΣ",
 }
 EXCLUDED_MARKERS = [
     "ΕΛΛΗΝΙΚΟ ΜΕΤΡΟ",
@@ -48,11 +50,11 @@ TARGET_MARKERS = [
 ]
 
 PAGE_SIZE = 100
-FEED_TITLE = "Διαύγεια - Αποφάσεις ΜΕΤΡΟ ΑΕΒΕ"
+FEED_TITLE = "Διαύγεια - Αποφάσεις ΜΕΤΡΟ ΑΕΒΕ / ΑΚΙΝΗΤΑ ΘΡΙΑΣ"
 FEED_LINK = "https://diavgeia.gov.gr"
 FEED_DESCRIPTION = (
-    "Automated RSS feed of Diavgeia decisions that mention ΜΕΤΡΟ ΑΕΒΕ, "
-    f"organization {ORGANIZATION_UID} ({ORGANIZATION_LABEL})"
+    "Automated RSS feed of Diavgeia decisions that mention ΜΕΤΡΟ ΑΕΒΕ or "
+    f"ΑΚΙΝΗΤΑ ΘΡΙΑΣ, organization {ORGANIZATION_UID} ({ORGANIZATION_LABEL})"
 )
 # Keep in sync with the workflow cron: '0 */3 * * *' -> every 180 minutes
 TTL_MINUTES = 180
