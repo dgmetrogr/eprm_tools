@@ -1,7 +1,7 @@
 # Greek Environmental Permit and Diavgeia Decision RSS Feeds
 
 Automated RSS feeds of Greek environmental permit (EPRM / ΥΠΕΝ) and Diavgeia
-decisions for target entities (`ΜΕΤΡΟ ΑΕΒΕ`, `Ten Brinke`), published via
+decisions for target entities (`ΜΕΤΡΟ ΑΕΒΕ`, `Ten Brinke`, `ΑΚΙΝΗΤΑ ΘΡΙΑΣ`), published via
 GitHub Actions and consumed by Outlook.
 
 ---
@@ -12,7 +12,7 @@ GitHub Actions and consumed by Outlook.
 - **Output:** `eprm_tools/feed.xml`
 - **Workflow:** `.github/workflows/rss.yml` (runs every 3 hours)
 - **Source API:** `https://api.eprm.ypen.gr/v1/license-decisions`
-- **Target entities:** `ΜΕΤΡΟ ΑΕΒΕ`, `Ten Brinke`
+- **Target entities:** `ΜΕΤΡΟ ΑΕΒΕ`, `Ten Brinke`, `ΑΚΙΝΗΤΑ ΘΡΙΑΣ`
 - **Exclusions:** `ΕΛΛΗΝΙΚΟ ΜΕΤΡΟ Α.Ε.`, `ΑΤΤΙΚΟ ΜΕΤΡΟ Α.Ε.`,
   `ΘΡΙΑΣΙΟ ΕΜΠΟΡΕΥΜΑΤΙΚΟ ΚΕΝΤΡΟ Α.Ε.`, `ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΕΛΕΥΣΙΝΑΣ ΘΡΙΑΣΙΟ`
 
@@ -31,7 +31,7 @@ the decision PDF and Diavgeia page.
 - **Output:** `eprm_tools/diavgeia_feed.xml`
 - **Workflow:** `.github/workflows/diavgeia_rss.yml` (runs every 3 hours)
 - **Source API:** `https://diavgeia.gov.gr/luminapi/api/search` (Organization `50196` / ΑΠΟΚΕΝΤΡΩΜΕΝΗ ΔΙΟΙΚΗΣΗ ΑΤΤΙΚΗΣ)
-- **Target entities:** `ΜΕΤΡΟ ΑΕΒΕ` (queried via phrase searches for `"ΜΕΤΡΟ ΑΕΒΕ"`, `"ΜΕΤΡΟ Α.Ε.Β.Ε."`)
+- **Target entities:** `ΜΕΤΡΟ ΑΕΒΕ`, `ΑΚΙΝΗΤΑ ΘΡΙΑΣ` (queried via phrase searches for `"ΜΕΤΡΟ ΑΕΒΕ"`, `"ΜΕΤΡΟ Α.Ε.Β.Ε."`, `"ΑΚΙΝΗΤΑ ΘΡΙΑΣ"`)
 - **Exclusions:** `ΕΛΛΗΝΙΚΟ ΜΕΤΡΟ`, `ΑΤΤΙΚΟ ΜΕΤΡΟ`, `ΘΡΙΑΣΙΟ ΕΜΠΟΡΕΥΜΑΤΙΚΟ ΚΕΝΤΡΟ`, `ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΕΛΕΥΣΙΝΑΣ ΘΡΙΑΣΙΟ`
 
 ### Description details
