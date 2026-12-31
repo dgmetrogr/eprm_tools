@@ -2,7 +2,7 @@ name: Generate Diavgeia RSS Feed
 
 on:
   schedule:
-    - cron: '0 */3 * * *'  # Runs every 3 hours
+    - cron: '47 */3 * * *'  # Runs every 3 hours
   workflow_dispatch:
 
 permissions:
@@ -42,9 +42,9 @@ jobs:
           from pathlib import Path
 
           workflow = Path(".github/workflows/diavgeia_rss.yml").read_text(encoding="utf-8")
-          match = re.search(r"cron:\s*'0 \*/(\d+) \* \* \*'", workflow)
+          match = re.search(r"cron:\s*'47 \*/(\d+) \* \* \*'", workflow)
           if not match:
-              raise SystemExit("Could not parse a '0 */N * * *' cron from the workflow.")
+              raise SystemExit("Could not parse a '47 */N * * *' cron from the workflow.")
           hours = int(match.group(1))
           expected = hours * 60
 
