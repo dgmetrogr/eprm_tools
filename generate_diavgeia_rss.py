@@ -56,7 +56,7 @@ FEED_DESCRIPTION = (
     "Automated RSS feed of Diavgeia decisions that mention ΜΕΤΡΟ ΑΕΒΕ or "
     f"ΑΚΙΝΗΤΑ ΘΡΙΑΣ, organization {ORGANIZATION_UID} ({ORGANIZATION_LABEL})"
 )
-# Keep in sync with the workflow cron: '0 */3 * * *' -> every 180 minutes
+# Keep in sync with the workflow cron: '47 */3 * * *' -> every 180 minutes
 TTL_MINUTES = 180
 
 # Meta fields rendered explicitly; everything else in the meta list is kept
